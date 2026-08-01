@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JR Ticket Bot - Privacy Policy</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            font-family: Arial, sans-serif;
+            background: #202225;
+            color: #f2f3f5;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+            padding: 35px;
+            background: #2f3136;
+            border-radius: 12px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: #5865f2;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            color: #ffffff;
+            margin-top: 30px;
+        }
+
+        .date {
+            color: #b9bbbe;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #40444b;
+            color: #b9bbbe;
+            font-size: 14px;
+        }
+
+        a {
+            color: #5865f2;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>JR Ticket Bot — Privacy Policy</h1>
+
+    <p class="date">
+        <strong>Last Updated:</strong> August 1, 2026
+    </p>
+
+    <p>
+        JR Ticket Bot ("the Bot") is a Discord bot designed to help
+        Discord server owners and staff manage support tickets.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+
+    <p>
+        JR Ticket Bot may process information necessary for its features
+        to function, such as:
+    </p>
+
+    <ul>
+        <li>Discord user IDs</li>
+        <li>Discord server IDs</li>
+        <li>Discord channel IDs</li>
+        <li>Discord role IDs</li>
+        <li>Ticket messages and information submitted within ticket channels</li>
+        <li>Bot configuration and settings</li>
+    </ul>
+
+    <p>
+        JR Ticket Bot does not intentionally collect passwords, payment
+        information, or other highly sensitive personal information.
+    </p>
+
+    <h2>2. How Information Is Used</h2>
+
+    <p>
+        Information processed by JR Ticket Bot may be used to:
+    </p>
+
+    <ul>
+        <li>Create and manage support tickets</li>
+        <li>Identify users and servers</li>
+        <li>Apply server-specific bot settings</li>
+        <li>Provide ticket management features</li>
+        <li>Maintain and improve the Bot</li>
+    </ul>
+
+    <h2>3. Data Sharing</h2>
+
+    <p>
+        JR Ticket Bot does not sell or intentionally share collected
+        information with third parties for advertising purposes.
+    </p>
+
+    <p>
+        Information may be processed by Discord and other services
+        required to operate the Bot.
+    </p>
+
+    <h2>4. Data Storage</h2>
+
+    <p>
+        Depending on the Bot's configuration, some information may be
+        temporarily or permanently stored to provide its features.
+    </p>
+
+    <p>
+        Server owners and administrators are responsible for managing
+        information contained within their own Discord ticket channels.
+    </p>
+
+    <h2>5. Data Deletion</h2>
+
+    <p>
+        If you would like information associated with JR Ticket Bot to
+        be deleted, contact the JR Ticket Bot administration team through
+        the official support Discord server.
+    </p>
+
+    <p>
+        Requests may require enough information to identify the relevant
+        server, user, or data.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+
+    <p>
+        JR Ticket Bot is not designed to knowingly collect personal
+        information from children.
+    </p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+
+    <p>
+        This Privacy Policy may be updated from time to time. Changes
+        will be published on this page.
+    </p>
+
+    <h2>8. Contact</h2>
+
+    <p>
+        For questions or requests regarding this Privacy Policy, contact
+        the JR Ticket Bot administration team through the official
+        support Discord server.
+    </p>
+
+    <footer>
+        JR Ticket Bot<br>
+        © 2026 JR Ticket Bot. All rights reserved.
+    </footer>
+
+</div>
+
+</body>
+</html>
